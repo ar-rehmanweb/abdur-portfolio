@@ -244,6 +244,7 @@ a {
     letter-spacing: -2px;
     /* Gradient text effect */
     background: linear-gradient(to bottom, #fff, #666);
+    background-clip: text;
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
 }
@@ -418,4 +419,35 @@ a {
     }
 
     .btn { padding: 0.8rem 2rem; }
+
+    /* Contact Page Mobile Adjustments */
+    .page-header {
+        padding-top: 100px; /* Further reduced */
+        padding-bottom: 2rem;
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr; /* Stack vertically */
+        gap: 1.5rem;
+    }
+
+    .glass-card {
+        padding: 1.5rem;
+    }
+
+    .page-title {
+        font-size: 2.5rem;
+    }
+}
+
+/* Tablet Responsiveness */
+@media screen and (min-width: 769px) and (max-width: 1024px) {
+    .page-header {
+        padding-top: 140px;
+    }
+
+    .contact-grid {
+        grid-template-columns: repeat(2, 1fr); /* 2 columns on tablet */
+        gap: 2rem;
+    }
 }
